@@ -1,0 +1,2503 @@
+[
+  {
+    "name": "Dashboard_Home",
+    "url": "https://voice.coddlesuite.com/app",
+    "title": "Overview",
+    "screenshot": "module_Dashboard_Home.png",
+    "links": [
+      {
+        "text": "Dialo",
+        "href": "https://voice.coddlesuite.com/app",
+        "ariaLabel": "Overview"
+      },
+      {
+        "text": "Overview",
+        "href": "https://voice.coddlesuite.com/app",
+        "ariaLabel": "Overview"
+      },
+      {
+        "text": "Agents",
+        "href": "https://voice.coddlesuite.com/app/agents",
+        "ariaLabel": "Agents"
+      },
+      {
+        "text": "Knowledge",
+        "href": "https://voice.coddlesuite.com/app/knowledge",
+        "ariaLabel": "Knowledge"
+      },
+      {
+        "text": "Test call",
+        "href": "https://voice.coddlesuite.com/app/test-call",
+        "ariaLabel": "Test call"
+      },
+      {
+        "text": "Phone numbers",
+        "href": "https://voice.coddlesuite.com/app/numbers",
+        "ariaLabel": "Phone numbers"
+      },
+      {
+        "text": "API keys",
+        "href": "https://voice.coddlesuite.com/app/api-keys",
+        "ariaLabel": "API keys"
+      },
+      {
+        "text": "Widget",
+        "href": "https://voice.coddlesuite.com/app/widget",
+        "ariaLabel": "Widget"
+      },
+      {
+        "text": "Webhooks",
+        "href": "https://voice.coddlesuite.com/app/settings/webhooks",
+        "ariaLabel": "Webhooks"
+      },
+      {
+        "text": "Integrations",
+        "href": "https://voice.coddlesuite.com/app/integrations",
+        "ariaLabel": "Integrations"
+      },
+      {
+        "text": "Calls",
+        "href": "https://voice.coddlesuite.com/app/calls",
+        "ariaLabel": "Calls"
+      },
+      {
+        "text": "Billing",
+        "href": "https://voice.coddlesuite.com/app/billing",
+        "ariaLabel": "Billing"
+      },
+      {
+        "text": "Settings",
+        "href": "https://voice.coddlesuite.com/app/settings",
+        "ariaLabel": "Settings"
+      },
+      {
+        "text": "Coddle Technologies\nKanishk",
+        "href": "https://voice.coddlesuite.com/app/settings",
+        "ariaLabel": ""
+      },
+      {
+        "text": "Edit Aswini V",
+        "href": "https://voice.coddlesuite.com/app/agents/7a3eee6e-4bec-4438-8dcc-8b962566235f",
+        "ariaLabel": ""
+      },
+      {
+        "text": "New agent",
+        "href": "https://voice.coddlesuite.com/app/agents/new",
+        "ariaLabel": ""
+      },
+      {
+        "text": "Talk to Aswini V\nHear your agent from the browser. No phone needed.",
+        "href": "https://voice.coddlesuite.com/app/test-call?agent=7a3eee6e-4bec-4438-8dcc-8b962566235f",
+        "ariaLabel": ""
+      },
+      {
+        "text": "Balance\n\u20b9436.55\nTop up",
+        "href": "https://voice.coddlesuite.com/app/billing",
+        "ariaLabel": ""
+      },
+      {
+        "text": "",
+        "href": "https://voice.coddlesuite.com/app/numbers",
+        "ariaLabel": "Connect a phone number"
+      },
+      {
+        "text": "View all",
+        "href": "https://voice.coddlesuite.com/app/agents",
+        "ariaLabel": ""
+      },
+      {
+        "text": "Aswini V\nUpdated 05/11/2026",
+        "href": "https://voice.coddlesuite.com/app/agents/7a3eee6e-4bec-4438-8dcc-8b962566235f",
+        "ariaLabel": ""
+      },
+      {
+        "text": "Football talks\nUpdated 05/11/2026",
+        "href": "https://voice.coddlesuite.com/app/agents/c0a0f09a-ce6d-4c92-b931-2639227047b3",
+        "ariaLabel": ""
+      }
+    ],
+    "buttons": [],
+    "inputs": [],
+    "tables": [],
+    "tabs": []
+  },
+  {
+    "name": "Agents",
+    "url": "https://voice.coddlesuite.com/app/agents",
+    "title": "Agents",
+    "screenshot": "module_Agents.png",
+    "links": [
+      {
+        "text": "Dialo",
+        "href": "https://voice.coddlesuite.com/app",
+        "ariaLabel": "Overview"
+      },
+      {
+        "text": "Overview",
+        "href": "https://voice.coddlesuite.com/app",
+        "ariaLabel": "Overview"
+      },
+      {
+        "text": "Agents",
+        "href": "https://voice.coddlesuite.com/app/agents",
+        "ariaLabel": "Agents"
+      },
+      {
+        "text": "Knowledge",
+        "href": "https://voice.coddlesuite.com/app/knowledge",
+        "ariaLabel": "Knowledge"
+      },
+      {
+        "text": "Test call",
+        "href": "https://voice.coddlesuite.com/app/test-call",
+        "ariaLabel": "Test call"
+      },
+      {
+        "text": "Phone numbers",
+        "href": "https://voice.coddlesuite.com/app/numbers",
+        "ariaLabel": "Phone numbers"
+      },
+      {
+        "text": "API keys",
+        "href": "https://voice.coddlesuite.com/app/api-keys",
+        "ariaLabel": "API keys"
+      },
+      {
+        "text": "Widget",
+        "href": "https://voice.coddlesuite.com/app/widget",
+        "ariaLabel": "Widget"
+      },
+      {
+        "text": "Webhooks",
+        "href": "https://voice.coddlesuite.com/app/settings/webhooks",
+        "ariaLabel": "Webhooks"
+      },
+      {
+        "text": "Integrations",
+        "href": "https://voice.coddlesuite.com/app/integrations",
+        "ariaLabel": "Integrations"
+      },
+      {
+        "text": "Calls",
+        "href": "https://voice.coddlesuite.com/app/calls",
+        "ariaLabel": "Calls"
+      },
+      {
+        "text": "Billing",
+        "href": "https://voice.coddlesuite.com/app/billing",
+        "ariaLabel": "Billing"
+      },
+      {
+        "text": "Settings",
+        "href": "https://voice.coddlesuite.com/app/settings",
+        "ariaLabel": "Settings"
+      },
+      {
+        "text": "Coddle Technologies\nKanishk",
+        "href": "https://voice.coddlesuite.com/app/settings",
+        "ariaLabel": ""
+      },
+      {
+        "text": "New agent",
+        "href": "https://voice.coddlesuite.com/app/agents/new",
+        "ariaLabel": ""
+      },
+      {
+        "text": "Aswini V\n\n\u201cHello I am Aswini! Thanks for calling. How can I help you today?\u201d\n\nAria\nEnglish (India)",
+        "href": "https://voice.coddlesuite.com/app/agents/7a3eee6e-4bec-4438-8dcc-8b962566235f",
+        "ariaLabel": ""
+      },
+      {
+        "text": "Football talks\n\n\u201cHello! Thanks for calling. How can I help you today?\u201d\n\nAria\nEnglish (India)",
+        "href": "https://voice.coddlesuite.com/app/agents/c0a0f09a-ce6d-4c92-b931-2639227047b3",
+        "ariaLabel": ""
+      }
+    ],
+    "buttons": [],
+    "inputs": [],
+    "tables": [],
+    "tabs": []
+  },
+  {
+    "name": "Knowledge",
+    "url": "https://voice.coddlesuite.com/app/knowledge",
+    "title": "Knowledge",
+    "screenshot": "module_Knowledge.png",
+    "links": [
+      {
+        "text": "Dialo",
+        "href": "https://voice.coddlesuite.com/app",
+        "ariaLabel": "Overview"
+      },
+      {
+        "text": "Overview",
+        "href": "https://voice.coddlesuite.com/app",
+        "ariaLabel": "Overview"
+      },
+      {
+        "text": "Agents",
+        "href": "https://voice.coddlesuite.com/app/agents",
+        "ariaLabel": "Agents"
+      },
+      {
+        "text": "Knowledge",
+        "href": "https://voice.coddlesuite.com/app/knowledge",
+        "ariaLabel": "Knowledge"
+      },
+      {
+        "text": "Test call",
+        "href": "https://voice.coddlesuite.com/app/test-call",
+        "ariaLabel": "Test call"
+      },
+      {
+        "text": "Phone numbers",
+        "href": "https://voice.coddlesuite.com/app/numbers",
+        "ariaLabel": "Phone numbers"
+      },
+      {
+        "text": "API keys",
+        "href": "https://voice.coddlesuite.com/app/api-keys",
+        "ariaLabel": "API keys"
+      },
+      {
+        "text": "Widget",
+        "href": "https://voice.coddlesuite.com/app/widget",
+        "ariaLabel": "Widget"
+      },
+      {
+        "text": "Webhooks",
+        "href": "https://voice.coddlesuite.com/app/settings/webhooks",
+        "ariaLabel": "Webhooks"
+      },
+      {
+        "text": "Integrations",
+        "href": "https://voice.coddlesuite.com/app/integrations",
+        "ariaLabel": "Integrations"
+      },
+      {
+        "text": "Calls",
+        "href": "https://voice.coddlesuite.com/app/calls",
+        "ariaLabel": "Calls"
+      },
+      {
+        "text": "Billing",
+        "href": "https://voice.coddlesuite.com/app/billing",
+        "ariaLabel": "Billing"
+      },
+      {
+        "text": "Settings",
+        "href": "https://voice.coddlesuite.com/app/settings",
+        "ariaLabel": "Settings"
+      },
+      {
+        "text": "Coddle Technologies\nKanishk",
+        "href": "https://voice.coddlesuite.com/app/settings",
+        "ariaLabel": ""
+      }
+    ],
+    "buttons": [
+      {
+        "text": "Create",
+        "type": "submit",
+        "id": "",
+        "className": "",
+        "disabled": false
+      }
+    ],
+    "inputs": [
+      {
+        "tag": "input",
+        "type": "text",
+        "name": "",
+        "id": "kb-name",
+        "placeholder": "Name, e.g. Support FAQ",
+        "required": true
+      }
+    ],
+    "tables": [],
+    "tabs": []
+  },
+  {
+    "name": "Test call",
+    "url": "https://voice.coddlesuite.com/app/test-call",
+    "title": "Test call",
+    "screenshot": "module_Test_call.png",
+    "links": [
+      {
+        "text": "Dialo",
+        "href": "https://voice.coddlesuite.com/app",
+        "ariaLabel": "Overview"
+      },
+      {
+        "text": "Overview",
+        "href": "https://voice.coddlesuite.com/app",
+        "ariaLabel": "Overview"
+      },
+      {
+        "text": "Agents",
+        "href": "https://voice.coddlesuite.com/app/agents",
+        "ariaLabel": "Agents"
+      },
+      {
+        "text": "Knowledge",
+        "href": "https://voice.coddlesuite.com/app/knowledge",
+        "ariaLabel": "Knowledge"
+      },
+      {
+        "text": "Test call",
+        "href": "https://voice.coddlesuite.com/app/test-call",
+        "ariaLabel": "Test call"
+      },
+      {
+        "text": "Phone numbers",
+        "href": "https://voice.coddlesuite.com/app/numbers",
+        "ariaLabel": "Phone numbers"
+      },
+      {
+        "text": "API keys",
+        "href": "https://voice.coddlesuite.com/app/api-keys",
+        "ariaLabel": "API keys"
+      },
+      {
+        "text": "Widget",
+        "href": "https://voice.coddlesuite.com/app/widget",
+        "ariaLabel": "Widget"
+      },
+      {
+        "text": "Webhooks",
+        "href": "https://voice.coddlesuite.com/app/settings/webhooks",
+        "ariaLabel": "Webhooks"
+      },
+      {
+        "text": "Integrations",
+        "href": "https://voice.coddlesuite.com/app/integrations",
+        "ariaLabel": "Integrations"
+      },
+      {
+        "text": "Calls",
+        "href": "https://voice.coddlesuite.com/app/calls",
+        "ariaLabel": "Calls"
+      },
+      {
+        "text": "Billing",
+        "href": "https://voice.coddlesuite.com/app/billing",
+        "ariaLabel": "Billing"
+      },
+      {
+        "text": "Settings",
+        "href": "https://voice.coddlesuite.com/app/settings",
+        "ariaLabel": "Settings"
+      },
+      {
+        "text": "Coddle Technologies\nKanishk",
+        "href": "https://voice.coddlesuite.com/app/settings",
+        "ariaLabel": ""
+      }
+    ],
+    "buttons": [],
+    "inputs": [
+      {
+        "tag": "select",
+        "type": "select-one",
+        "name": "",
+        "id": "agent",
+        "placeholder": null,
+        "required": false
+      }
+    ],
+    "tables": [],
+    "tabs": []
+  },
+  {
+    "name": "Phone numbers",
+    "url": "https://voice.coddlesuite.com/app/numbers",
+    "title": "Phone numbers",
+    "screenshot": "module_Phone_numbers.png",
+    "links": [
+      {
+        "text": "Dialo",
+        "href": "https://voice.coddlesuite.com/app",
+        "ariaLabel": "Overview"
+      },
+      {
+        "text": "Overview",
+        "href": "https://voice.coddlesuite.com/app",
+        "ariaLabel": "Overview"
+      },
+      {
+        "text": "Agents",
+        "href": "https://voice.coddlesuite.com/app/agents",
+        "ariaLabel": "Agents"
+      },
+      {
+        "text": "Knowledge",
+        "href": "https://voice.coddlesuite.com/app/knowledge",
+        "ariaLabel": "Knowledge"
+      },
+      {
+        "text": "Test call",
+        "href": "https://voice.coddlesuite.com/app/test-call",
+        "ariaLabel": "Test call"
+      },
+      {
+        "text": "Phone numbers",
+        "href": "https://voice.coddlesuite.com/app/numbers",
+        "ariaLabel": "Phone numbers"
+      },
+      {
+        "text": "API keys",
+        "href": "https://voice.coddlesuite.com/app/api-keys",
+        "ariaLabel": "API keys"
+      },
+      {
+        "text": "Widget",
+        "href": "https://voice.coddlesuite.com/app/widget",
+        "ariaLabel": "Widget"
+      },
+      {
+        "text": "Webhooks",
+        "href": "https://voice.coddlesuite.com/app/settings/webhooks",
+        "ariaLabel": "Webhooks"
+      },
+      {
+        "text": "Integrations",
+        "href": "https://voice.coddlesuite.com/app/integrations",
+        "ariaLabel": "Integrations"
+      },
+      {
+        "text": "Calls",
+        "href": "https://voice.coddlesuite.com/app/calls",
+        "ariaLabel": "Calls"
+      },
+      {
+        "text": "Billing",
+        "href": "https://voice.coddlesuite.com/app/billing",
+        "ariaLabel": "Billing"
+      },
+      {
+        "text": "Settings",
+        "href": "https://voice.coddlesuite.com/app/settings",
+        "ariaLabel": "Settings"
+      },
+      {
+        "text": "Coddle Technologies\nKanishk",
+        "href": "https://voice.coddlesuite.com/app/settings",
+        "ariaLabel": ""
+      },
+      {
+        "text": "Dialo numbers",
+        "href": "https://voice.coddlesuite.com/app/numbers?",
+        "ariaLabel": ""
+      },
+      {
+        "text": "Bring your own (SIP)",
+        "href": "https://voice.coddlesuite.com/app/numbers?tab=byon",
+        "ariaLabel": ""
+      }
+    ],
+    "buttons": [],
+    "inputs": [],
+    "tables": [],
+    "tabs": []
+  },
+  {
+    "name": "API keys",
+    "url": "https://voice.coddlesuite.com/app/api-keys",
+    "title": "API keys",
+    "screenshot": "module_API_keys.png",
+    "links": [
+      {
+        "text": "Dialo",
+        "href": "https://voice.coddlesuite.com/app",
+        "ariaLabel": "Overview"
+      },
+      {
+        "text": "Overview",
+        "href": "https://voice.coddlesuite.com/app",
+        "ariaLabel": "Overview"
+      },
+      {
+        "text": "Agents",
+        "href": "https://voice.coddlesuite.com/app/agents",
+        "ariaLabel": "Agents"
+      },
+      {
+        "text": "Knowledge",
+        "href": "https://voice.coddlesuite.com/app/knowledge",
+        "ariaLabel": "Knowledge"
+      },
+      {
+        "text": "Test call",
+        "href": "https://voice.coddlesuite.com/app/test-call",
+        "ariaLabel": "Test call"
+      },
+      {
+        "text": "Phone numbers",
+        "href": "https://voice.coddlesuite.com/app/numbers",
+        "ariaLabel": "Phone numbers"
+      },
+      {
+        "text": "API keys",
+        "href": "https://voice.coddlesuite.com/app/api-keys",
+        "ariaLabel": "API keys"
+      },
+      {
+        "text": "Widget",
+        "href": "https://voice.coddlesuite.com/app/widget",
+        "ariaLabel": "Widget"
+      },
+      {
+        "text": "Webhooks",
+        "href": "https://voice.coddlesuite.com/app/settings/webhooks",
+        "ariaLabel": "Webhooks"
+      },
+      {
+        "text": "Integrations",
+        "href": "https://voice.coddlesuite.com/app/integrations",
+        "ariaLabel": "Integrations"
+      },
+      {
+        "text": "Calls",
+        "href": "https://voice.coddlesuite.com/app/calls",
+        "ariaLabel": "Calls"
+      },
+      {
+        "text": "Billing",
+        "href": "https://voice.coddlesuite.com/app/billing",
+        "ariaLabel": "Billing"
+      },
+      {
+        "text": "Settings",
+        "href": "https://voice.coddlesuite.com/app/settings",
+        "ariaLabel": "Settings"
+      },
+      {
+        "text": "Coddle Technologies\nKanishk",
+        "href": "https://voice.coddlesuite.com/app/settings",
+        "ariaLabel": ""
+      }
+    ],
+    "buttons": [
+      {
+        "text": "Create key",
+        "type": "submit",
+        "id": "",
+        "className": "svelte-1b54x88",
+        "disabled": false
+      }
+    ],
+    "inputs": [
+      {
+        "tag": "input",
+        "type": "text",
+        "name": "",
+        "id": "key-name",
+        "placeholder": "Production CRM",
+        "required": true
+      }
+    ],
+    "tables": [],
+    "tabs": []
+  },
+  {
+    "name": "Widget",
+    "url": "https://voice.coddlesuite.com/app/widget",
+    "title": "Website widget",
+    "screenshot": "module_Widget.png",
+    "links": [
+      {
+        "text": "Dialo",
+        "href": "https://voice.coddlesuite.com/app",
+        "ariaLabel": "Overview"
+      },
+      {
+        "text": "Overview",
+        "href": "https://voice.coddlesuite.com/app",
+        "ariaLabel": "Overview"
+      },
+      {
+        "text": "Agents",
+        "href": "https://voice.coddlesuite.com/app/agents",
+        "ariaLabel": "Agents"
+      },
+      {
+        "text": "Knowledge",
+        "href": "https://voice.coddlesuite.com/app/knowledge",
+        "ariaLabel": "Knowledge"
+      },
+      {
+        "text": "Test call",
+        "href": "https://voice.coddlesuite.com/app/test-call",
+        "ariaLabel": "Test call"
+      },
+      {
+        "text": "Phone numbers",
+        "href": "https://voice.coddlesuite.com/app/numbers",
+        "ariaLabel": "Phone numbers"
+      },
+      {
+        "text": "API keys",
+        "href": "https://voice.coddlesuite.com/app/api-keys",
+        "ariaLabel": "API keys"
+      },
+      {
+        "text": "Widget",
+        "href": "https://voice.coddlesuite.com/app/widget",
+        "ariaLabel": "Widget"
+      },
+      {
+        "text": "Webhooks",
+        "href": "https://voice.coddlesuite.com/app/settings/webhooks",
+        "ariaLabel": "Webhooks"
+      },
+      {
+        "text": "Integrations",
+        "href": "https://voice.coddlesuite.com/app/integrations",
+        "ariaLabel": "Integrations"
+      },
+      {
+        "text": "Calls",
+        "href": "https://voice.coddlesuite.com/app/calls",
+        "ariaLabel": "Calls"
+      },
+      {
+        "text": "Billing",
+        "href": "https://voice.coddlesuite.com/app/billing",
+        "ariaLabel": "Billing"
+      },
+      {
+        "text": "Settings",
+        "href": "https://voice.coddlesuite.com/app/settings",
+        "ariaLabel": "Settings"
+      },
+      {
+        "text": "Coddle Technologies\nKanishk",
+        "href": "https://voice.coddlesuite.com/app/settings",
+        "ariaLabel": ""
+      }
+    ],
+    "buttons": [
+      {
+        "text": "Create key",
+        "type": "submit",
+        "id": "",
+        "className": "svelte-1l7yu5h",
+        "disabled": false
+      }
+    ],
+    "inputs": [
+      {
+        "tag": "select",
+        "type": "select-one",
+        "name": "",
+        "id": "agent",
+        "placeholder": null,
+        "required": false
+      },
+      {
+        "tag": "textarea",
+        "type": "textarea",
+        "name": "",
+        "id": "sites",
+        "placeholder": "https://example.com",
+        "required": true
+      }
+    ],
+    "tables": [],
+    "tabs": []
+  },
+  {
+    "name": "Webhooks",
+    "url": "https://voice.coddlesuite.com/app/settings/webhooks",
+    "title": "Webhooks",
+    "screenshot": "module_Webhooks.png",
+    "links": [
+      {
+        "text": "Dialo",
+        "href": "https://voice.coddlesuite.com/app",
+        "ariaLabel": "Overview"
+      },
+      {
+        "text": "Overview",
+        "href": "https://voice.coddlesuite.com/app",
+        "ariaLabel": "Overview"
+      },
+      {
+        "text": "Agents",
+        "href": "https://voice.coddlesuite.com/app/agents",
+        "ariaLabel": "Agents"
+      },
+      {
+        "text": "Knowledge",
+        "href": "https://voice.coddlesuite.com/app/knowledge",
+        "ariaLabel": "Knowledge"
+      },
+      {
+        "text": "Test call",
+        "href": "https://voice.coddlesuite.com/app/test-call",
+        "ariaLabel": "Test call"
+      },
+      {
+        "text": "Phone numbers",
+        "href": "https://voice.coddlesuite.com/app/numbers",
+        "ariaLabel": "Phone numbers"
+      },
+      {
+        "text": "API keys",
+        "href": "https://voice.coddlesuite.com/app/api-keys",
+        "ariaLabel": "API keys"
+      },
+      {
+        "text": "Widget",
+        "href": "https://voice.coddlesuite.com/app/widget",
+        "ariaLabel": "Widget"
+      },
+      {
+        "text": "Webhooks",
+        "href": "https://voice.coddlesuite.com/app/settings/webhooks",
+        "ariaLabel": "Webhooks"
+      },
+      {
+        "text": "Integrations",
+        "href": "https://voice.coddlesuite.com/app/integrations",
+        "ariaLabel": "Integrations"
+      },
+      {
+        "text": "Calls",
+        "href": "https://voice.coddlesuite.com/app/calls",
+        "ariaLabel": "Calls"
+      },
+      {
+        "text": "Billing",
+        "href": "https://voice.coddlesuite.com/app/billing",
+        "ariaLabel": "Billing"
+      },
+      {
+        "text": "Settings",
+        "href": "https://voice.coddlesuite.com/app/settings",
+        "ariaLabel": "Settings"
+      },
+      {
+        "text": "Coddle Technologies\nKanishk",
+        "href": "https://voice.coddlesuite.com/app/settings",
+        "ariaLabel": ""
+      }
+    ],
+    "buttons": [
+      {
+        "text": "Add webhook",
+        "type": "submit",
+        "id": "",
+        "className": "",
+        "disabled": false
+      }
+    ],
+    "inputs": [
+      {
+        "tag": "input",
+        "type": "text",
+        "name": "",
+        "id": "wh-name",
+        "placeholder": "CRM",
+        "required": false
+      },
+      {
+        "tag": "input",
+        "type": "url",
+        "name": "",
+        "id": "wh-url",
+        "placeholder": "https://api.example.com/calls",
+        "required": true
+      },
+      {
+        "tag": "input",
+        "type": "radio",
+        "name": "wh-scope",
+        "id": "",
+        "placeholder": "",
+        "required": false
+      },
+      {
+        "tag": "input",
+        "type": "radio",
+        "name": "wh-scope",
+        "id": "",
+        "placeholder": "",
+        "required": false
+      }
+    ],
+    "tables": [],
+    "tabs": []
+  },
+  {
+    "name": "Integrations",
+    "url": "https://voice.coddlesuite.com/app/integrations",
+    "title": "Integrations",
+    "screenshot": "module_Integrations.png",
+    "links": [
+      {
+        "text": "Dialo",
+        "href": "https://voice.coddlesuite.com/app",
+        "ariaLabel": "Overview"
+      },
+      {
+        "text": "Overview",
+        "href": "https://voice.coddlesuite.com/app",
+        "ariaLabel": "Overview"
+      },
+      {
+        "text": "Agents",
+        "href": "https://voice.coddlesuite.com/app/agents",
+        "ariaLabel": "Agents"
+      },
+      {
+        "text": "Knowledge",
+        "href": "https://voice.coddlesuite.com/app/knowledge",
+        "ariaLabel": "Knowledge"
+      },
+      {
+        "text": "Test call",
+        "href": "https://voice.coddlesuite.com/app/test-call",
+        "ariaLabel": "Test call"
+      },
+      {
+        "text": "Phone numbers",
+        "href": "https://voice.coddlesuite.com/app/numbers",
+        "ariaLabel": "Phone numbers"
+      },
+      {
+        "text": "API keys",
+        "href": "https://voice.coddlesuite.com/app/api-keys",
+        "ariaLabel": "API keys"
+      },
+      {
+        "text": "Widget",
+        "href": "https://voice.coddlesuite.com/app/widget",
+        "ariaLabel": "Widget"
+      },
+      {
+        "text": "Webhooks",
+        "href": "https://voice.coddlesuite.com/app/settings/webhooks",
+        "ariaLabel": "Webhooks"
+      },
+      {
+        "text": "Integrations",
+        "href": "https://voice.coddlesuite.com/app/integrations",
+        "ariaLabel": "Integrations"
+      },
+      {
+        "text": "Calls",
+        "href": "https://voice.coddlesuite.com/app/calls",
+        "ariaLabel": "Calls"
+      },
+      {
+        "text": "Billing",
+        "href": "https://voice.coddlesuite.com/app/billing",
+        "ariaLabel": "Billing"
+      },
+      {
+        "text": "Settings",
+        "href": "https://voice.coddlesuite.com/app/settings",
+        "ariaLabel": "Settings"
+      },
+      {
+        "text": "Coddle Technologies\nKanishk",
+        "href": "https://voice.coddlesuite.com/app/settings",
+        "ariaLabel": ""
+      },
+      {
+        "text": "SMS\n\nLet agents text callers a link or a confirmation during the call.",
+        "href": "https://voice.coddlesuite.com/app/integrations/messaging",
+        "ariaLabel": ""
+      },
+      {
+        "text": "WhatsApp\n\nSend WhatsApp messages from your business number during the call.",
+        "href": "https://voice.coddlesuite.com/app/integrations/messaging",
+        "ariaLabel": ""
+      }
+    ],
+    "buttons": [
+      {
+        "text": "Connect",
+        "type": "submit",
+        "id": "",
+        "className": "",
+        "disabled": false
+      }
+    ],
+    "inputs": [
+      {
+        "tag": "input",
+        "type": "password",
+        "name": "",
+        "id": "calcom-key",
+        "placeholder": "cal_live_\u2026",
+        "required": true
+      }
+    ],
+    "tables": [],
+    "tabs": []
+  },
+  {
+    "name": "Calls",
+    "url": "https://voice.coddlesuite.com/app/calls",
+    "title": "Calls",
+    "screenshot": "module_Calls.png",
+    "links": [
+      {
+        "text": "Dialo",
+        "href": "https://voice.coddlesuite.com/app",
+        "ariaLabel": "Overview"
+      },
+      {
+        "text": "Overview",
+        "href": "https://voice.coddlesuite.com/app",
+        "ariaLabel": "Overview"
+      },
+      {
+        "text": "Agents",
+        "href": "https://voice.coddlesuite.com/app/agents",
+        "ariaLabel": "Agents"
+      },
+      {
+        "text": "Knowledge",
+        "href": "https://voice.coddlesuite.com/app/knowledge",
+        "ariaLabel": "Knowledge"
+      },
+      {
+        "text": "Test call",
+        "href": "https://voice.coddlesuite.com/app/test-call",
+        "ariaLabel": "Test call"
+      },
+      {
+        "text": "Phone numbers",
+        "href": "https://voice.coddlesuite.com/app/numbers",
+        "ariaLabel": "Phone numbers"
+      },
+      {
+        "text": "API keys",
+        "href": "https://voice.coddlesuite.com/app/api-keys",
+        "ariaLabel": "API keys"
+      },
+      {
+        "text": "Widget",
+        "href": "https://voice.coddlesuite.com/app/widget",
+        "ariaLabel": "Widget"
+      },
+      {
+        "text": "Webhooks",
+        "href": "https://voice.coddlesuite.com/app/settings/webhooks",
+        "ariaLabel": "Webhooks"
+      },
+      {
+        "text": "Integrations",
+        "href": "https://voice.coddlesuite.com/app/integrations",
+        "ariaLabel": "Integrations"
+      },
+      {
+        "text": "Calls",
+        "href": "https://voice.coddlesuite.com/app/calls",
+        "ariaLabel": "Calls"
+      },
+      {
+        "text": "Billing",
+        "href": "https://voice.coddlesuite.com/app/billing",
+        "ariaLabel": "Billing"
+      },
+      {
+        "text": "Settings",
+        "href": "https://voice.coddlesuite.com/app/settings",
+        "ariaLabel": "Settings"
+      },
+      {
+        "text": "Coddle Technologies\nKanishk",
+        "href": "https://voice.coddlesuite.com/app/settings",
+        "ariaLabel": ""
+      },
+      {
+        "text": "Football talks\nkanishk.k@coddletech.com \u00b7 Browser\n5 Nov, 16:07\n\u2014\nLive",
+        "href": "https://voice.coddlesuite.com/app/calls/d2d55850-75ef-471b-bf59-15c73ec9180c",
+        "ariaLabel": ""
+      },
+      {
+        "text": "Football talks\nkanishk.k@coddletech.com \u00b7 Browser\n5 Nov, 16:04\n1:52\nCompleted",
+        "href": "https://voice.coddlesuite.com/app/calls/3deb4ce5-5d81-48cf-a417-aab093f61629",
+        "ariaLabel": ""
+      },
+      {
+        "text": "Football talks\nkanishk.k@coddletech.com \u00b7 Browser\n5 Nov, 16:02\n1:41\nCompleted",
+        "href": "https://voice.coddlesuite.com/app/calls/e89515a9-b3c1-4119-bd00-c2028a989eeb",
+        "ariaLabel": ""
+      },
+      {
+        "text": "Aswini V\nkanishk.k@coddletech.com \u00b7 Browser\n5 Nov, 15:58\n0:47\nCompleted",
+        "href": "https://voice.coddlesuite.com/app/calls/c62817e5-5938-4642-9015-e8012b39f458",
+        "ariaLabel": ""
+      },
+      {
+        "text": "Football talks\nkanishk.k@coddletech.com \u00b7 Browser\n5 Nov, 15:53\n2:16\nCompleted",
+        "href": "https://voice.coddlesuite.com/app/calls/b62aa88f-ccfa-4e70-8155-2473a3f52d92",
+        "ariaLabel": ""
+      },
+      {
+        "text": "Aswini V\nkanishk.k@coddletech.com \u00b7 Browser\n5 Nov, 15:47\n0:04\nCompleted",
+        "href": "https://voice.coddlesuite.com/app/calls/e189889e-d8f9-4ec7-a7b2-3086af486479",
+        "ariaLabel": ""
+      }
+    ],
+    "buttons": [],
+    "inputs": [
+      {
+        "tag": "select",
+        "type": "select-one",
+        "name": "",
+        "id": "f-agent",
+        "placeholder": null,
+        "required": false
+      },
+      {
+        "tag": "select",
+        "type": "select-one",
+        "name": "",
+        "id": "f-status",
+        "placeholder": null,
+        "required": false
+      },
+      {
+        "tag": "input",
+        "type": "date",
+        "name": "",
+        "id": "f-from",
+        "placeholder": "",
+        "required": false
+      },
+      {
+        "tag": "input",
+        "type": "date",
+        "name": "",
+        "id": "f-to",
+        "placeholder": "",
+        "required": false
+      }
+    ],
+    "tables": [],
+    "tabs": []
+  },
+  {
+    "name": "Billing",
+    "url": "https://voice.coddlesuite.com/app/billing",
+    "title": "Billing",
+    "screenshot": "module_Billing.png",
+    "links": [
+      {
+        "text": "Dialo",
+        "href": "https://voice.coddlesuite.com/app",
+        "ariaLabel": "Overview"
+      },
+      {
+        "text": "Overview",
+        "href": "https://voice.coddlesuite.com/app",
+        "ariaLabel": "Overview"
+      },
+      {
+        "text": "Agents",
+        "href": "https://voice.coddlesuite.com/app/agents",
+        "ariaLabel": "Agents"
+      },
+      {
+        "text": "Knowledge",
+        "href": "https://voice.coddlesuite.com/app/knowledge",
+        "ariaLabel": "Knowledge"
+      },
+      {
+        "text": "Test call",
+        "href": "https://voice.coddlesuite.com/app/test-call",
+        "ariaLabel": "Test call"
+      },
+      {
+        "text": "Phone numbers",
+        "href": "https://voice.coddlesuite.com/app/numbers",
+        "ariaLabel": "Phone numbers"
+      },
+      {
+        "text": "API keys",
+        "href": "https://voice.coddlesuite.com/app/api-keys",
+        "ariaLabel": "API keys"
+      },
+      {
+        "text": "Widget",
+        "href": "https://voice.coddlesuite.com/app/widget",
+        "ariaLabel": "Widget"
+      },
+      {
+        "text": "Webhooks",
+        "href": "https://voice.coddlesuite.com/app/settings/webhooks",
+        "ariaLabel": "Webhooks"
+      },
+      {
+        "text": "Integrations",
+        "href": "https://voice.coddlesuite.com/app/integrations",
+        "ariaLabel": "Integrations"
+      },
+      {
+        "text": "Calls",
+        "href": "https://voice.coddlesuite.com/app/calls",
+        "ariaLabel": "Calls"
+      },
+      {
+        "text": "Billing",
+        "href": "https://voice.coddlesuite.com/app/billing",
+        "ariaLabel": "Billing"
+      },
+      {
+        "text": "Settings",
+        "href": "https://voice.coddlesuite.com/app/settings",
+        "ariaLabel": "Settings"
+      },
+      {
+        "text": "Coddle Technologies\nKanishk",
+        "href": "https://voice.coddlesuite.com/app/settings",
+        "ariaLabel": ""
+      },
+      {
+        "text": "Call \u00b7 Football talks",
+        "href": "https://voice.coddlesuite.com/app/calls/d2d55850-75ef-471b-bf59-15c73ec9180c",
+        "ariaLabel": ""
+      },
+      {
+        "text": "Call \u00b7 Football talks",
+        "href": "https://voice.coddlesuite.com/app/calls/3deb4ce5-5d81-48cf-a417-aab093f61629",
+        "ariaLabel": ""
+      },
+      {
+        "text": "Call \u00b7 Football talks",
+        "href": "https://voice.coddlesuite.com/app/calls/e89515a9-b3c1-4119-bd00-c2028a989eeb",
+        "ariaLabel": ""
+      },
+      {
+        "text": "Call \u00b7 Aswini V",
+        "href": "https://voice.coddlesuite.com/app/calls/c62817e5-5938-4642-9015-e8012b39f458",
+        "ariaLabel": ""
+      },
+      {
+        "text": "Call \u00b7 Football talks",
+        "href": "https://voice.coddlesuite.com/app/calls/b62aa88f-ccfa-4e70-8155-2473a3f52d92",
+        "ariaLabel": ""
+      },
+      {
+        "text": "Call \u00b7 Aswini V",
+        "href": "https://voice.coddlesuite.com/app/calls/e189889e-d8f9-4ec7-a7b2-3086af486479",
+        "ariaLabel": ""
+      }
+    ],
+    "buttons": [
+      {
+        "text": "\u20b9500.00",
+        "type": "button",
+        "id": "",
+        "className": "ghost-light svelte-kwv9co",
+        "disabled": true
+      },
+      {
+        "text": "\u20b91,000.00",
+        "type": "button",
+        "id": "",
+        "className": "ghost-light svelte-kwv9co",
+        "disabled": true
+      },
+      {
+        "text": "\u20b92,500.00",
+        "type": "button",
+        "id": "",
+        "className": "ghost-light svelte-kwv9co",
+        "disabled": true
+      },
+      {
+        "text": "\u20b95,000.00",
+        "type": "button",
+        "id": "",
+        "className": "ghost-light svelte-kwv9co",
+        "disabled": true
+      },
+      {
+        "text": "Save",
+        "type": "submit",
+        "id": "",
+        "className": "",
+        "disabled": false
+      }
+    ],
+    "inputs": [
+      {
+        "tag": "input",
+        "type": "text",
+        "name": "",
+        "id": "gstin",
+        "placeholder": "27AAPFU0939F1ZV",
+        "required": false
+      },
+      {
+        "tag": "select",
+        "type": "select-one",
+        "name": "",
+        "id": "gst-state",
+        "placeholder": null,
+        "required": false
+      },
+      {
+        "tag": "textarea",
+        "type": "textarea",
+        "name": "",
+        "id": "billing-address",
+        "placeholder": "",
+        "required": false
+      }
+    ],
+    "tables": [],
+    "tabs": []
+  },
+  {
+    "name": "Settings",
+    "url": "https://voice.coddlesuite.com/app/settings",
+    "title": "Settings",
+    "screenshot": "module_Settings.png",
+    "links": [
+      {
+        "text": "Dialo",
+        "href": "https://voice.coddlesuite.com/app",
+        "ariaLabel": "Overview"
+      },
+      {
+        "text": "Overview",
+        "href": "https://voice.coddlesuite.com/app",
+        "ariaLabel": "Overview"
+      },
+      {
+        "text": "Agents",
+        "href": "https://voice.coddlesuite.com/app/agents",
+        "ariaLabel": "Agents"
+      },
+      {
+        "text": "Knowledge",
+        "href": "https://voice.coddlesuite.com/app/knowledge",
+        "ariaLabel": "Knowledge"
+      },
+      {
+        "text": "Test call",
+        "href": "https://voice.coddlesuite.com/app/test-call",
+        "ariaLabel": "Test call"
+      },
+      {
+        "text": "Phone numbers",
+        "href": "https://voice.coddlesuite.com/app/numbers",
+        "ariaLabel": "Phone numbers"
+      },
+      {
+        "text": "API keys",
+        "href": "https://voice.coddlesuite.com/app/api-keys",
+        "ariaLabel": "API keys"
+      },
+      {
+        "text": "Widget",
+        "href": "https://voice.coddlesuite.com/app/widget",
+        "ariaLabel": "Widget"
+      },
+      {
+        "text": "Webhooks",
+        "href": "https://voice.coddlesuite.com/app/settings/webhooks",
+        "ariaLabel": "Webhooks"
+      },
+      {
+        "text": "Integrations",
+        "href": "https://voice.coddlesuite.com/app/integrations",
+        "ariaLabel": "Integrations"
+      },
+      {
+        "text": "Calls",
+        "href": "https://voice.coddlesuite.com/app/calls",
+        "ariaLabel": "Calls"
+      },
+      {
+        "text": "Billing",
+        "href": "https://voice.coddlesuite.com/app/billing",
+        "ariaLabel": "Billing"
+      },
+      {
+        "text": "Settings",
+        "href": "https://voice.coddlesuite.com/app/settings",
+        "ariaLabel": "Settings"
+      },
+      {
+        "text": "Coddle Technologies\nKanishk",
+        "href": "https://voice.coddlesuite.com/app/settings",
+        "ariaLabel": ""
+      },
+      {
+        "text": "Billing",
+        "href": "https://voice.coddlesuite.com/app/billing",
+        "ariaLabel": ""
+      }
+    ],
+    "buttons": [
+      {
+        "text": "Save",
+        "type": "submit",
+        "id": "",
+        "className": "",
+        "disabled": true
+      },
+      {
+        "text": "Save",
+        "type": "submit",
+        "id": "",
+        "className": "",
+        "disabled": true
+      },
+      {
+        "text": "Change password",
+        "type": "submit",
+        "id": "",
+        "className": "secondary",
+        "disabled": false
+      }
+    ],
+    "inputs": [
+      {
+        "tag": "input",
+        "type": "text",
+        "name": "",
+        "id": "account-name",
+        "placeholder": "",
+        "required": true
+      },
+      {
+        "tag": "input",
+        "type": "text",
+        "name": "",
+        "id": "name",
+        "placeholder": "",
+        "required": true
+      },
+      {
+        "tag": "input",
+        "type": "email",
+        "name": "",
+        "id": "email",
+        "placeholder": "",
+        "required": false
+      },
+      {
+        "tag": "input",
+        "type": "email",
+        "name": "",
+        "id": "",
+        "placeholder": "",
+        "required": false
+      },
+      {
+        "tag": "input",
+        "type": "password",
+        "name": "",
+        "id": "current-password",
+        "placeholder": "",
+        "required": true
+      },
+      {
+        "tag": "input",
+        "type": "password",
+        "name": "",
+        "id": "new-password",
+        "placeholder": "",
+        "required": true
+      }
+    ],
+    "tables": [],
+    "tabs": []
+  },
+  {
+    "name": "Edit Aswini V",
+    "url": "https://voice.coddlesuite.com/app/agents/7a3eee6e-4bec-4438-8dcc-8b962566235f",
+    "title": "Aswini V",
+    "screenshot": "module_Edit_Aswini_V.png",
+    "links": [
+      {
+        "text": "Dialo",
+        "href": "https://voice.coddlesuite.com/app",
+        "ariaLabel": "Overview"
+      },
+      {
+        "text": "Overview",
+        "href": "https://voice.coddlesuite.com/app",
+        "ariaLabel": "Overview"
+      },
+      {
+        "text": "Agents",
+        "href": "https://voice.coddlesuite.com/app/agents",
+        "ariaLabel": "Agents"
+      },
+      {
+        "text": "Knowledge",
+        "href": "https://voice.coddlesuite.com/app/knowledge",
+        "ariaLabel": "Knowledge"
+      },
+      {
+        "text": "Test call",
+        "href": "https://voice.coddlesuite.com/app/test-call",
+        "ariaLabel": "Test call"
+      },
+      {
+        "text": "Phone numbers",
+        "href": "https://voice.coddlesuite.com/app/numbers",
+        "ariaLabel": "Phone numbers"
+      },
+      {
+        "text": "API keys",
+        "href": "https://voice.coddlesuite.com/app/api-keys",
+        "ariaLabel": "API keys"
+      },
+      {
+        "text": "Widget",
+        "href": "https://voice.coddlesuite.com/app/widget",
+        "ariaLabel": "Widget"
+      },
+      {
+        "text": "Webhooks",
+        "href": "https://voice.coddlesuite.com/app/settings/webhooks",
+        "ariaLabel": "Webhooks"
+      },
+      {
+        "text": "Integrations",
+        "href": "https://voice.coddlesuite.com/app/integrations",
+        "ariaLabel": "Integrations"
+      },
+      {
+        "text": "Calls",
+        "href": "https://voice.coddlesuite.com/app/calls",
+        "ariaLabel": "Calls"
+      },
+      {
+        "text": "Billing",
+        "href": "https://voice.coddlesuite.com/app/billing",
+        "ariaLabel": "Billing"
+      },
+      {
+        "text": "Settings",
+        "href": "https://voice.coddlesuite.com/app/settings",
+        "ariaLabel": "Settings"
+      },
+      {
+        "text": "Coddle Technologies\nKanishk",
+        "href": "https://voice.coddlesuite.com/app/settings",
+        "ariaLabel": ""
+      },
+      {
+        "text": "Agents",
+        "href": "https://voice.coddlesuite.com/app/agents",
+        "ariaLabel": ""
+      },
+      {
+        "text": "Test call",
+        "href": "https://voice.coddlesuite.com/app/test-call?agent=7a3eee6e-4bec-4438-8dcc-8b962566235f",
+        "ariaLabel": ""
+      },
+      {
+        "text": "Add one in Settings \u2192 Webhooks",
+        "href": "https://voice.coddlesuite.com/app/settings/webhooks",
+        "ariaLabel": ""
+      },
+      {
+        "text": "Create one",
+        "href": "https://voice.coddlesuite.com/app/knowledge",
+        "ariaLabel": ""
+      },
+      {
+        "text": "Messaging",
+        "href": "https://voice.coddlesuite.com/app/integrations/messaging",
+        "ariaLabel": ""
+      },
+      {
+        "text": "UTCP",
+        "href": "https://www.utcp.io/",
+        "ariaLabel": ""
+      },
+      {
+        "text": "Integrations",
+        "href": "https://voice.coddlesuite.com/app/integrations",
+        "ariaLabel": ""
+      }
+    ],
+    "buttons": [
+      {
+        "text": "Call me",
+        "type": "button",
+        "id": "",
+        "className": "secondary",
+        "disabled": false
+      },
+      {
+        "text": "Start with call reason, name, phone and email",
+        "type": "button",
+        "id": "",
+        "className": "secondary",
+        "disabled": false
+      },
+      {
+        "text": "Delete",
+        "type": "button",
+        "id": "",
+        "className": "ghost danger",
+        "disabled": false
+      },
+      {
+        "text": "Save changes",
+        "type": "submit",
+        "id": "",
+        "className": "",
+        "disabled": false
+      },
+      {
+        "text": "Add tool",
+        "type": "button",
+        "id": "",
+        "className": "secondary",
+        "disabled": false
+      },
+      {
+        "text": "Add destination",
+        "type": "button",
+        "id": "",
+        "className": "ghost add svelte-1fkd29",
+        "disabled": false
+      },
+      {
+        "text": "Save transfers",
+        "type": "submit",
+        "id": "",
+        "className": "",
+        "disabled": false
+      },
+      {
+        "text": "Save messaging",
+        "type": "submit",
+        "id": "",
+        "className": "",
+        "disabled": false
+      },
+      {
+        "text": "Add server",
+        "type": "button",
+        "id": "",
+        "className": "secondary",
+        "disabled": false
+      },
+      {
+        "text": "Add manual",
+        "type": "button",
+        "id": "",
+        "className": "secondary",
+        "disabled": false
+      }
+    ],
+    "inputs": [
+      {
+        "tag": "input",
+        "type": "text",
+        "name": "",
+        "id": "name",
+        "placeholder": "",
+        "required": true
+      },
+      {
+        "tag": "input",
+        "type": "text",
+        "name": "",
+        "id": "first",
+        "placeholder": "",
+        "required": false
+      },
+      {
+        "tag": "textarea",
+        "type": "textarea",
+        "name": "",
+        "id": "prompt",
+        "placeholder": "",
+        "required": false
+      },
+      {
+        "tag": "input",
+        "type": "checkbox",
+        "name": "",
+        "id": "",
+        "placeholder": "",
+        "required": false
+      },
+      {
+        "tag": "input",
+        "type": "text",
+        "name": "",
+        "id": "consent",
+        "placeholder": "",
+        "required": false
+      },
+      {
+        "tag": "input",
+        "type": "radio",
+        "name": "voice",
+        "id": "",
+        "placeholder": "",
+        "required": false
+      },
+      {
+        "tag": "input",
+        "type": "radio",
+        "name": "voice",
+        "id": "",
+        "placeholder": "",
+        "required": false
+      },
+      {
+        "tag": "input",
+        "type": "radio",
+        "name": "voice",
+        "id": "",
+        "placeholder": "",
+        "required": false
+      },
+      {
+        "tag": "input",
+        "type": "radio",
+        "name": "voice",
+        "id": "",
+        "placeholder": "",
+        "required": false
+      },
+      {
+        "tag": "input",
+        "type": "radio",
+        "name": "voice",
+        "id": "",
+        "placeholder": "",
+        "required": false
+      },
+      {
+        "tag": "input",
+        "type": "radio",
+        "name": "voice",
+        "id": "",
+        "placeholder": "",
+        "required": false
+      },
+      {
+        "tag": "input",
+        "type": "radio",
+        "name": "voice",
+        "id": "",
+        "placeholder": "",
+        "required": false
+      },
+      {
+        "tag": "input",
+        "type": "radio",
+        "name": "voice",
+        "id": "",
+        "placeholder": "",
+        "required": false
+      },
+      {
+        "tag": "select",
+        "type": "select-one",
+        "name": "",
+        "id": "language",
+        "placeholder": null,
+        "required": false
+      },
+      {
+        "tag": "input",
+        "type": "radio",
+        "name": "turn",
+        "id": "",
+        "placeholder": "",
+        "required": false
+      },
+      {
+        "tag": "input",
+        "type": "radio",
+        "name": "turn",
+        "id": "",
+        "placeholder": "",
+        "required": false
+      },
+      {
+        "tag": "input",
+        "type": "radio",
+        "name": "turn",
+        "id": "",
+        "placeholder": "",
+        "required": false
+      },
+      {
+        "tag": "input",
+        "type": "radio",
+        "name": "engine",
+        "id": "",
+        "placeholder": "",
+        "required": false
+      },
+      {
+        "tag": "input",
+        "type": "radio",
+        "name": "engine",
+        "id": "",
+        "placeholder": "",
+        "required": false
+      },
+      {
+        "tag": "input",
+        "type": "checkbox",
+        "name": "",
+        "id": "",
+        "placeholder": "",
+        "required": false
+      },
+      {
+        "tag": "input",
+        "type": "checkbox",
+        "name": "",
+        "id": "",
+        "placeholder": "",
+        "required": false
+      }
+    ],
+    "tables": [],
+    "tabs": []
+  },
+  {
+    "name": "New agent",
+    "url": "https://voice.coddlesuite.com/app/agents/new",
+    "title": "New agent",
+    "screenshot": "module_New_agent.png",
+    "links": [
+      {
+        "text": "Dialo",
+        "href": "https://voice.coddlesuite.com/app",
+        "ariaLabel": "Overview"
+      },
+      {
+        "text": "Overview",
+        "href": "https://voice.coddlesuite.com/app",
+        "ariaLabel": "Overview"
+      },
+      {
+        "text": "Agents",
+        "href": "https://voice.coddlesuite.com/app/agents",
+        "ariaLabel": "Agents"
+      },
+      {
+        "text": "Knowledge",
+        "href": "https://voice.coddlesuite.com/app/knowledge",
+        "ariaLabel": "Knowledge"
+      },
+      {
+        "text": "Test call",
+        "href": "https://voice.coddlesuite.com/app/test-call",
+        "ariaLabel": "Test call"
+      },
+      {
+        "text": "Phone numbers",
+        "href": "https://voice.coddlesuite.com/app/numbers",
+        "ariaLabel": "Phone numbers"
+      },
+      {
+        "text": "API keys",
+        "href": "https://voice.coddlesuite.com/app/api-keys",
+        "ariaLabel": "API keys"
+      },
+      {
+        "text": "Widget",
+        "href": "https://voice.coddlesuite.com/app/widget",
+        "ariaLabel": "Widget"
+      },
+      {
+        "text": "Webhooks",
+        "href": "https://voice.coddlesuite.com/app/settings/webhooks",
+        "ariaLabel": "Webhooks"
+      },
+      {
+        "text": "Integrations",
+        "href": "https://voice.coddlesuite.com/app/integrations",
+        "ariaLabel": "Integrations"
+      },
+      {
+        "text": "Calls",
+        "href": "https://voice.coddlesuite.com/app/calls",
+        "ariaLabel": "Calls"
+      },
+      {
+        "text": "Billing",
+        "href": "https://voice.coddlesuite.com/app/billing",
+        "ariaLabel": "Billing"
+      },
+      {
+        "text": "Settings",
+        "href": "https://voice.coddlesuite.com/app/settings",
+        "ariaLabel": "Settings"
+      },
+      {
+        "text": "Coddle Technologies\nKanishk",
+        "href": "https://voice.coddlesuite.com/app/settings",
+        "ariaLabel": ""
+      },
+      {
+        "text": "Agents",
+        "href": "https://voice.coddlesuite.com/app/agents",
+        "ariaLabel": ""
+      },
+      {
+        "text": "Add one in Settings \u2192 Webhooks",
+        "href": "https://voice.coddlesuite.com/app/settings/webhooks",
+        "ariaLabel": ""
+      }
+    ],
+    "buttons": [
+      {
+        "text": "Receptionist",
+        "type": "button",
+        "id": "",
+        "className": "chip",
+        "disabled": false
+      },
+      {
+        "text": "Appointment booking",
+        "type": "button",
+        "id": "",
+        "className": "chip",
+        "disabled": false
+      },
+      {
+        "text": "Lead qualification",
+        "type": "button",
+        "id": "",
+        "className": "chip",
+        "disabled": false
+      },
+      {
+        "text": "Start with call reason, name, phone and email",
+        "type": "button",
+        "id": "",
+        "className": "secondary",
+        "disabled": false
+      },
+      {
+        "text": "Create agent",
+        "type": "submit",
+        "id": "",
+        "className": "",
+        "disabled": false
+      }
+    ],
+    "inputs": [
+      {
+        "tag": "input",
+        "type": "text",
+        "name": "",
+        "id": "name",
+        "placeholder": "",
+        "required": true
+      },
+      {
+        "tag": "input",
+        "type": "text",
+        "name": "",
+        "id": "first",
+        "placeholder": "",
+        "required": false
+      },
+      {
+        "tag": "textarea",
+        "type": "textarea",
+        "name": "",
+        "id": "prompt",
+        "placeholder": "",
+        "required": false
+      },
+      {
+        "tag": "input",
+        "type": "checkbox",
+        "name": "",
+        "id": "",
+        "placeholder": "",
+        "required": false
+      },
+      {
+        "tag": "input",
+        "type": "text",
+        "name": "",
+        "id": "consent",
+        "placeholder": "",
+        "required": false
+      },
+      {
+        "tag": "input",
+        "type": "radio",
+        "name": "voice",
+        "id": "",
+        "placeholder": "",
+        "required": false
+      },
+      {
+        "tag": "input",
+        "type": "radio",
+        "name": "voice",
+        "id": "",
+        "placeholder": "",
+        "required": false
+      },
+      {
+        "tag": "input",
+        "type": "radio",
+        "name": "voice",
+        "id": "",
+        "placeholder": "",
+        "required": false
+      },
+      {
+        "tag": "input",
+        "type": "radio",
+        "name": "voice",
+        "id": "",
+        "placeholder": "",
+        "required": false
+      },
+      {
+        "tag": "input",
+        "type": "radio",
+        "name": "voice",
+        "id": "",
+        "placeholder": "",
+        "required": false
+      },
+      {
+        "tag": "input",
+        "type": "radio",
+        "name": "voice",
+        "id": "",
+        "placeholder": "",
+        "required": false
+      },
+      {
+        "tag": "input",
+        "type": "radio",
+        "name": "voice",
+        "id": "",
+        "placeholder": "",
+        "required": false
+      },
+      {
+        "tag": "input",
+        "type": "radio",
+        "name": "voice",
+        "id": "",
+        "placeholder": "",
+        "required": false
+      },
+      {
+        "tag": "select",
+        "type": "select-one",
+        "name": "",
+        "id": "language",
+        "placeholder": null,
+        "required": false
+      },
+      {
+        "tag": "input",
+        "type": "radio",
+        "name": "turn",
+        "id": "",
+        "placeholder": "",
+        "required": false
+      },
+      {
+        "tag": "input",
+        "type": "radio",
+        "name": "turn",
+        "id": "",
+        "placeholder": "",
+        "required": false
+      },
+      {
+        "tag": "input",
+        "type": "radio",
+        "name": "turn",
+        "id": "",
+        "placeholder": "",
+        "required": false
+      },
+      {
+        "tag": "input",
+        "type": "radio",
+        "name": "engine",
+        "id": "",
+        "placeholder": "",
+        "required": false
+      },
+      {
+        "tag": "input",
+        "type": "radio",
+        "name": "engine",
+        "id": "",
+        "placeholder": "",
+        "required": false
+      }
+    ],
+    "tables": [],
+    "tabs": []
+  },
+  {
+    "name": "Talk to Aswini V\nHear your agent from the browser. No phone needed.",
+    "url": "https://voice.coddlesuite.com/app/test-call?agent=7a3eee6e-4bec-4438-8dcc-8b962566235f",
+    "title": "Test call",
+    "screenshot": "module_Talk_to_Aswini_V_Hear_your_agent_from_the_browser__No_phone_needed_.png",
+    "links": [
+      {
+        "text": "Dialo",
+        "href": "https://voice.coddlesuite.com/app",
+        "ariaLabel": "Overview"
+      },
+      {
+        "text": "Overview",
+        "href": "https://voice.coddlesuite.com/app",
+        "ariaLabel": "Overview"
+      },
+      {
+        "text": "Agents",
+        "href": "https://voice.coddlesuite.com/app/agents",
+        "ariaLabel": "Agents"
+      },
+      {
+        "text": "Knowledge",
+        "href": "https://voice.coddlesuite.com/app/knowledge",
+        "ariaLabel": "Knowledge"
+      },
+      {
+        "text": "Test call",
+        "href": "https://voice.coddlesuite.com/app/test-call",
+        "ariaLabel": "Test call"
+      },
+      {
+        "text": "Phone numbers",
+        "href": "https://voice.coddlesuite.com/app/numbers",
+        "ariaLabel": "Phone numbers"
+      },
+      {
+        "text": "API keys",
+        "href": "https://voice.coddlesuite.com/app/api-keys",
+        "ariaLabel": "API keys"
+      },
+      {
+        "text": "Widget",
+        "href": "https://voice.coddlesuite.com/app/widget",
+        "ariaLabel": "Widget"
+      },
+      {
+        "text": "Webhooks",
+        "href": "https://voice.coddlesuite.com/app/settings/webhooks",
+        "ariaLabel": "Webhooks"
+      },
+      {
+        "text": "Integrations",
+        "href": "https://voice.coddlesuite.com/app/integrations",
+        "ariaLabel": "Integrations"
+      },
+      {
+        "text": "Calls",
+        "href": "https://voice.coddlesuite.com/app/calls",
+        "ariaLabel": "Calls"
+      },
+      {
+        "text": "Billing",
+        "href": "https://voice.coddlesuite.com/app/billing",
+        "ariaLabel": "Billing"
+      },
+      {
+        "text": "Settings",
+        "href": "https://voice.coddlesuite.com/app/settings",
+        "ariaLabel": "Settings"
+      },
+      {
+        "text": "Coddle Technologies\nKanishk",
+        "href": "https://voice.coddlesuite.com/app/settings",
+        "ariaLabel": ""
+      }
+    ],
+    "buttons": [],
+    "inputs": [
+      {
+        "tag": "select",
+        "type": "select-one",
+        "name": "",
+        "id": "agent",
+        "placeholder": null,
+        "required": false
+      }
+    ],
+    "tables": [],
+    "tabs": []
+  },
+  {
+    "name": "Football talks\nUpdated 05/11/2026",
+    "url": "https://voice.coddlesuite.com/app/agents/c0a0f09a-ce6d-4c92-b931-2639227047b3",
+    "title": "Football talks",
+    "screenshot": "module_Football_talks_Updated_05_11_2026.png",
+    "links": [
+      {
+        "text": "Dialo",
+        "href": "https://voice.coddlesuite.com/app",
+        "ariaLabel": "Overview"
+      },
+      {
+        "text": "Overview",
+        "href": "https://voice.coddlesuite.com/app",
+        "ariaLabel": "Overview"
+      },
+      {
+        "text": "Agents",
+        "href": "https://voice.coddlesuite.com/app/agents",
+        "ariaLabel": "Agents"
+      },
+      {
+        "text": "Knowledge",
+        "href": "https://voice.coddlesuite.com/app/knowledge",
+        "ariaLabel": "Knowledge"
+      },
+      {
+        "text": "Test call",
+        "href": "https://voice.coddlesuite.com/app/test-call",
+        "ariaLabel": "Test call"
+      },
+      {
+        "text": "Phone numbers",
+        "href": "https://voice.coddlesuite.com/app/numbers",
+        "ariaLabel": "Phone numbers"
+      },
+      {
+        "text": "API keys",
+        "href": "https://voice.coddlesuite.com/app/api-keys",
+        "ariaLabel": "API keys"
+      },
+      {
+        "text": "Widget",
+        "href": "https://voice.coddlesuite.com/app/widget",
+        "ariaLabel": "Widget"
+      },
+      {
+        "text": "Webhooks",
+        "href": "https://voice.coddlesuite.com/app/settings/webhooks",
+        "ariaLabel": "Webhooks"
+      },
+      {
+        "text": "Integrations",
+        "href": "https://voice.coddlesuite.com/app/integrations",
+        "ariaLabel": "Integrations"
+      },
+      {
+        "text": "Calls",
+        "href": "https://voice.coddlesuite.com/app/calls",
+        "ariaLabel": "Calls"
+      },
+      {
+        "text": "Billing",
+        "href": "https://voice.coddlesuite.com/app/billing",
+        "ariaLabel": "Billing"
+      },
+      {
+        "text": "Settings",
+        "href": "https://voice.coddlesuite.com/app/settings",
+        "ariaLabel": "Settings"
+      },
+      {
+        "text": "Coddle Technologies\nKanishk",
+        "href": "https://voice.coddlesuite.com/app/settings",
+        "ariaLabel": ""
+      },
+      {
+        "text": "Agents",
+        "href": "https://voice.coddlesuite.com/app/agents",
+        "ariaLabel": ""
+      },
+      {
+        "text": "Test call",
+        "href": "https://voice.coddlesuite.com/app/test-call?agent=c0a0f09a-ce6d-4c92-b931-2639227047b3",
+        "ariaLabel": ""
+      },
+      {
+        "text": "Add one in Settings \u2192 Webhooks",
+        "href": "https://voice.coddlesuite.com/app/settings/webhooks",
+        "ariaLabel": ""
+      },
+      {
+        "text": "Create one",
+        "href": "https://voice.coddlesuite.com/app/knowledge",
+        "ariaLabel": ""
+      },
+      {
+        "text": "Messaging",
+        "href": "https://voice.coddlesuite.com/app/integrations/messaging",
+        "ariaLabel": ""
+      },
+      {
+        "text": "UTCP",
+        "href": "https://www.utcp.io/",
+        "ariaLabel": ""
+      },
+      {
+        "text": "Integrations",
+        "href": "https://voice.coddlesuite.com/app/integrations",
+        "ariaLabel": ""
+      }
+    ],
+    "buttons": [
+      {
+        "text": "Call me",
+        "type": "button",
+        "id": "",
+        "className": "secondary",
+        "disabled": false
+      },
+      {
+        "text": "Start with call reason, name, phone and email",
+        "type": "button",
+        "id": "",
+        "className": "secondary",
+        "disabled": false
+      },
+      {
+        "text": "Delete",
+        "type": "button",
+        "id": "",
+        "className": "ghost danger",
+        "disabled": false
+      },
+      {
+        "text": "Save changes",
+        "type": "submit",
+        "id": "",
+        "className": "",
+        "disabled": false
+      },
+      {
+        "text": "Add tool",
+        "type": "button",
+        "id": "",
+        "className": "secondary",
+        "disabled": false
+      },
+      {
+        "text": "Add destination",
+        "type": "button",
+        "id": "",
+        "className": "ghost add svelte-1fkd29",
+        "disabled": false
+      },
+      {
+        "text": "Save transfers",
+        "type": "submit",
+        "id": "",
+        "className": "",
+        "disabled": false
+      },
+      {
+        "text": "Save messaging",
+        "type": "submit",
+        "id": "",
+        "className": "",
+        "disabled": false
+      },
+      {
+        "text": "Add server",
+        "type": "button",
+        "id": "",
+        "className": "secondary",
+        "disabled": false
+      },
+      {
+        "text": "Add manual",
+        "type": "button",
+        "id": "",
+        "className": "secondary",
+        "disabled": false
+      }
+    ],
+    "inputs": [
+      {
+        "tag": "input",
+        "type": "text",
+        "name": "",
+        "id": "name",
+        "placeholder": "",
+        "required": true
+      },
+      {
+        "tag": "input",
+        "type": "text",
+        "name": "",
+        "id": "first",
+        "placeholder": "",
+        "required": false
+      },
+      {
+        "tag": "textarea",
+        "type": "textarea",
+        "name": "",
+        "id": "prompt",
+        "placeholder": "",
+        "required": false
+      },
+      {
+        "tag": "input",
+        "type": "checkbox",
+        "name": "",
+        "id": "",
+        "placeholder": "",
+        "required": false
+      },
+      {
+        "tag": "input",
+        "type": "text",
+        "name": "",
+        "id": "consent",
+        "placeholder": "",
+        "required": false
+      },
+      {
+        "tag": "input",
+        "type": "radio",
+        "name": "voice",
+        "id": "",
+        "placeholder": "",
+        "required": false
+      },
+      {
+        "tag": "input",
+        "type": "radio",
+        "name": "voice",
+        "id": "",
+        "placeholder": "",
+        "required": false
+      },
+      {
+        "tag": "input",
+        "type": "radio",
+        "name": "voice",
+        "id": "",
+        "placeholder": "",
+        "required": false
+      },
+      {
+        "tag": "input",
+        "type": "radio",
+        "name": "voice",
+        "id": "",
+        "placeholder": "",
+        "required": false
+      },
+      {
+        "tag": "input",
+        "type": "radio",
+        "name": "voice",
+        "id": "",
+        "placeholder": "",
+        "required": false
+      },
+      {
+        "tag": "input",
+        "type": "radio",
+        "name": "voice",
+        "id": "",
+        "placeholder": "",
+        "required": false
+      },
+      {
+        "tag": "input",
+        "type": "radio",
+        "name": "voice",
+        "id": "",
+        "placeholder": "",
+        "required": false
+      },
+      {
+        "tag": "input",
+        "type": "radio",
+        "name": "voice",
+        "id": "",
+        "placeholder": "",
+        "required": false
+      },
+      {
+        "tag": "select",
+        "type": "select-one",
+        "name": "",
+        "id": "language",
+        "placeholder": null,
+        "required": false
+      },
+      {
+        "tag": "input",
+        "type": "radio",
+        "name": "turn",
+        "id": "",
+        "placeholder": "",
+        "required": false
+      },
+      {
+        "tag": "input",
+        "type": "radio",
+        "name": "turn",
+        "id": "",
+        "placeholder": "",
+        "required": false
+      },
+      {
+        "tag": "input",
+        "type": "radio",
+        "name": "turn",
+        "id": "",
+        "placeholder": "",
+        "required": false
+      },
+      {
+        "tag": "input",
+        "type": "radio",
+        "name": "engine",
+        "id": "",
+        "placeholder": "",
+        "required": false
+      },
+      {
+        "tag": "input",
+        "type": "radio",
+        "name": "engine",
+        "id": "",
+        "placeholder": "",
+        "required": false
+      },
+      {
+        "tag": "input",
+        "type": "checkbox",
+        "name": "",
+        "id": "",
+        "placeholder": "",
+        "required": false
+      },
+      {
+        "tag": "input",
+        "type": "checkbox",
+        "name": "",
+        "id": "",
+        "placeholder": "",
+        "required": false
+      }
+    ],
+    "tables": [],
+    "tabs": []
+  }
+]
